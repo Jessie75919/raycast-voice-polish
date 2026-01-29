@@ -6,6 +6,9 @@ Traditional Chinese voice-to-text with AI polish. Powered by Gemini.
 
 ![Voice Polish Demo](https://github.com/Jessie75919/raycast-voice-polish/blob/main/assets/voice%20polish.png)
 
+## Introduction | 文章介紹
+[我只想打嘴砲！如何用 Vibe Coding 解放雙手！打造語音轉文字小幫手 Voice Polish！](https://jessie75919.github.io/side-project/raycast-transcribe/2026012801/)
+
 ## Features | 功能特色
 
 - 🎙️ **Voice Recording** - Record voice directly in Raycast | 直接在 Raycast 中錄製語音
