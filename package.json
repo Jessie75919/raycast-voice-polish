@@ -1,0 +1,167 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "voice-polish",
+  "title": "Voice Polish",
+  "description": "Traditional Chinese voice-to-text with AI polish. Powered by Gemini.",
+  "icon": "extension-icon.png",
+  "author": "jessie75919",
+  "categories": [
+    "Productivity"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "start-recording",
+      "title": "Start Recording",
+      "description": "Start recording voice for transcription and polish",
+      "mode": "view",
+      "icon": "mic.png",
+      "keywords": [
+        "voice",
+        "record",
+        "transcribe",
+        "polish",
+        "chinese"
+      ]
+    },
+    {
+      "name": "quick-record",
+      "title": "Quick Record",
+      "description": "Instantly start recording (uses preference setting)",
+      "mode": "view",
+      "icon": "mic-fill.png",
+      "keywords": [
+        "quick",
+        "instant",
+        "record"
+      ]
+    },
+    {
+      "name": "quick-record-colloquial",
+      "title": "Quick Record (Colloquial)",
+      "description": "Instantly start recording with colloquial/oral style",
+      "mode": "view",
+      "icon": "mic-fill.png",
+      "keywords": [
+        "quick",
+        "oral",
+        "colloquial",
+        "口語"
+      ]
+    },
+    {
+      "name": "quick-record-written",
+      "title": "Quick Record (Written)",
+      "description": "Instantly start recording with written/formal style",
+      "mode": "view",
+      "icon": "mic.png",
+      "keywords": [
+        "quick",
+        "written",
+        "formal",
+        "書面"
+      ]
+    },
+    {
+      "name": "quick-record-colloquial-en",
+      "title": "Quick Record (Colloquial EN)",
+      "description": "Instantly start recording with colloquial English output",
+      "mode": "view",
+      "icon": "mic-fill.png",
+      "keywords": [
+        "quick",
+        "english",
+        "colloquial",
+        "口語英文"
+      ]
+    },
+    {
+      "name": "quick-record-written-en",
+      "title": "Quick Record (Written EN)",
+      "description": "Instantly start recording with written/formal English output",
+      "mode": "view",
+      "icon": "mic.png",
+      "keywords": [
+        "quick",
+        "english",
+        "written",
+        "formal",
+        "書面英文"
+      ]
+    },
+    {
+      "name": "text-beautify",
+      "title": "Text Beautify",
+      "description": "將選取的口語化文字潤飾成適合書寫的版本",
+      "mode": "view",
+      "icon": "extension-icon.png",
+      "keywords": [
+        "beautify",
+        "潤飾",
+        "書面語",
+        "polish"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "geminiApiKey",
+      "title": "Gemini API Key",
+      "description": "Your Gemini API Key from Google AI Studio (https://aistudio.google.com/apikey)",
+      "type": "password",
+      "required": true
+    },
+    {
+      "name": "geminiModel",
+      "title": "Gemini Model",
+      "description": "The Gemini model to use for transcription and polishing",
+      "type": "textfield",
+      "default": "gemini-2.0-flash",
+      "required": false
+    },
+    {
+      "name": "polishMode",
+      "title": "Polish Mode",
+      "description": "Default text polishing style",
+      "type": "dropdown",
+      "default": "colloquial",
+      "required": false,
+      "data": [
+        {
+          "title": "Colloquial (口語)",
+          "value": "colloquial"
+        },
+        {
+          "title": "Written (書面)",
+          "value": "written"
+        }
+      ]
+    },
+    {
+      "name": "customTerms",
+      "title": "Custom Terms (專有名詞)",
+      "description": "Custom proper nouns, names, or terms for accurate recognition. Separate terms with commas (,).",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "小明,嚕嚕米,皮卡丘"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.64.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.8",
+    "@types/node": "20.10.0",
+    "@types/react": "18.2.27",
+    "eslint": "^8.51.0",
+    "prettier": "^3.0.3",
+    "typescript": "^5.2.2"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "npx @raycast/api@latest publish"
+  }
+}
