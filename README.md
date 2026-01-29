@@ -4,7 +4,7 @@ Traditional Chinese voice-to-text with AI polish. Powered by Gemini.
 
 錄製語音，AI 智能潤飾輸出高品質繁體中文。使用您自己的 Gemini API Key。
 
-![Voice Polish Demo](./assets/voice-polish.png)
+![Voice Polish Demo](https://github.com/Jessie75919/raycast-voice-polish/blob/main/assets/voice%20polish.png)
 
 ## Features | 功能特色
 
