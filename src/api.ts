@@ -1,5 +1,6 @@
 import { getPreferenceValues } from "@raycast/api";
 import { readFileSync } from "fs";
+import fetch, { Response, RequestInfo, RequestInit } from "node-fetch";
 import {
   getPolishSystemPrompt,
   PolishMode,
